@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <title>GameZone | Live Streams</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-cyborg-gaming.css">
+    <link rel="stylesheet" href="assets/css/streams.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet"href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/>
+<!--
+
+TemplateMo 579 Cyborg Gaming
+
+https://templatemo.com/tm-579-cyborg-gaming
+
+-->
+  </head>
+
+<body>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <nav class="main-nav">
+                    <!-- ***** Logo Start ***** -->
+                    <a href="index.html" class="logo" aria-label="GameZone home">
+                        <span class="gamezone-mark" aria-hidden="true">GZ</span>
+                        <span class="gamezone-wordmark">GAMEZONE</span>
+                    </a>
+                    <!-- ***** Logo End ***** -->
+                    <!-- ***** Search End ***** -->
+                    <div class="search-input">
+                      <form id="search" action="#">
+                        <input type="text" placeholder="Type Something" id='searchText' name="searchKeyword" onkeypress="handle" />
+                        <i class="fa fa-search"></i>
+                      </form>
+                    </div>
+                    <!-- ***** Search End ***** -->
+                    <!-- ***** Menu Start ***** -->
+                    <ul class="nav">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse</a></li>
+                        <li><a href="details.html">Details</a></li>
+                        <li><a href="streams.html" class="active">Streams</a></li>
+                        <li><a href="profile.html">Profile <img src="assets/images/profile-header.jpg" alt=""></a></li>
+                    </ul>   
+                    <a class='menu-trigger'>
+                        <span>Menu</span>
+                    </a>
+                    <!-- ***** Menu End ***** -->
+                </nav>
+            </div>
+        </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="page-content">
+
+          <main class="streams-page">
+            <section class="streams-hero" aria-labelledby="streams-title">
+              <div class="streams-hero__copy">
+                <span class="streams-eyebrow">GameZone / Streams</span>
+                <h1 id="streams-title">Find your next <span>big moment</span></h1>
+                <p>Discover creators, games, and esports highlights. Every channel, viewer count, and event on this page is sample demonstration content—not a real broadcast.</p>
+                <div class="streams-hero__stats">
+                  <span><strong>06</strong> sample channels</span>
+                  <span><strong>05</strong> game categories</span>
+                </div>
+              </div>
+              <div class="streams-hero__visual">
+                <img src="assets/images/stream-01.jpg" alt="Illustrative gaming stream artwork">
+                <span class="demo-stamp"><i class="fa fa-circle" aria-hidden="true"></i> DEMO PREVIEW</span>
+                <span class="streams-hero__caption">GameZone Stream Hub</span>
+              </div>
+            </section>
+
+            <section class="stream-directory" aria-labelledby="featured-streams-title">
+              <div class="streams-section-heading">
+                <div>
+                  <span class="streams-eyebrow">Made for your next watch</span>
+                  <h2 id="featured-streams-title">Featured streams</h2>
+                </div>
+                <p class="demo-disclaimer"><i class="fa fa-info-circle" aria-hidden="true"></i> Demo streamers and viewer counts only</p>
+              </div>
+
+              <div class="stream-filters" role="group" aria-label="Filter streams by category">
+                <button class="stream-filter is-active" type="button" data-stream-category="all" aria-pressed="true">All streams</button>
+                <button class="stream-filter" type="button" data-stream-category="FPS" aria-pressed="false">FPS</button>
+                <button class="stream-filter" type="button" data-stream-category="Battle Royale" aria-pressed="false">Battle Royale</button>
+                <button class="stream-filter" type="button" data-stream-category="RPG" aria-pressed="false">RPG</button>
+                <button class="stream-filter" type="button" data-stream-category="Racing" aria-pressed="false">Racing</button>
+                <button class="stream-filter" type="button" data-stream-category="Strategy" aria-pressed="false">Strategy</button>
+              </div>
+
+              <p class="stream-results" id="stream-results" role="status" aria-live="polite">Showing 6 demo streams</p>
+
+              <div class="stream-card-grid">
+                <article class="stream-card" data-stream-card data-category="FPS">
+                  <div class="stream-card__media">
+                    <img src="assets/images/stream-01.jpg" alt="Illustrative gameplay scene" loading="lazy">
+                    <span class="stream-card__demo">DEMO</span>
+                    <span class="stream-card__live" aria-label="Live-style indicator for demonstration only"><i aria-hidden="true"></i> LIVE <small>DEMO</small></span>
+                  </div>
+                  <div class="stream-card__body">
+                    <div class="stream-card__creator">
+                      <img src="assets/images/avatar-01.jpg" alt="" loading="lazy">
+                      <div><h3>NeonRook</h3><span>Sample streamer</span></div>
+                    </div>
+                    <p class="stream-card__game"><i class="fa fa-gamepad" aria-hidden="true"></i> Valorant <span>FPS</span></p>
+                    <div class="stream-card__footer">
+                      <span class="stream-viewers"><i class="fa fa-eye" aria-hidden="true"></i> 8,421 sample viewers</span>
+                      <button class="stream-preview-button" type="button" data-stream-preview data-streamer="NeonRook" data-game="Valorant" data-viewers="8,421">View demo</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="stream-card" data-stream-card data-category="Battle Royale">
+                  <div class="stream-card__media">
+                    <img src="assets/images/stream-02.jpg" alt="Illustrative gameplay scene" loading="lazy">
+                    <span class="stream-card__demo">DEMO</span>
+                    <span class="stream-card__live" aria-label="Live-style indicator for demonstration only"><i aria-hidden="true"></i> LIVE <small>DEMO</small></span>
+                  </div>
+                  <div class="stream-card__body">
+                    <div class="stream-card__creator">
+                      <img src="assets/images/avatar-02.jpg" alt="" loading="lazy">
+                      <div><h3>MiraMeteor</h3><span>Sample streamer</span></div>
+                    </div>
+                    <p class="stream-card__game"><i class="fa fa-gamepad" aria-hidden="true"></i> Apex Legends <span>Battle Royale</span></p>
+                    <div class="stream-card__footer">
+                      <span class="stream-viewers"><i class="fa fa-eye" aria-hidden="true"></i> 6,230 sample viewers</span>
+                      <button class="stream-preview-button" type="button" data-stream-preview data-streamer="MiraMeteor" data-game="Apex Legends" data-viewers="6,230">View demo</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="stream-card" data-stream-card data-category="RPG">
+                  <div class="stream-card__media">
+                    <img src="assets/images/stream-03.jpg" alt="Illustrative gameplay scene" loading="lazy">
+                    <span class="stream-card__demo">DEMO</span>
+                    <span class="stream-card__live" aria-label="Live-style indicator for demonstration only"><i aria-hidden="true"></i> LIVE <small>DEMO</small></span>
+                  </div>
+                  <div class="stream-card__body">
+                    <div class="stream-card__creator">
+                      <img src="assets/images/avatar-03.jpg" alt="" loading="lazy">
+                      <div><h3>LoreWeaver</h3><span>Sample streamer</span></div>
+                    </div>
+                    <p class="stream-card__game"><i class="fa fa-gamepad" aria-hidden="true"></i> Baldur's Gate 3 <span>RPG</span></p>
+                    <div class="stream-card__footer">
+                      <span class="stream-viewers"><i class="fa fa-eye" aria-hidden="true"></i> 4,185 sample viewers</span>
+                      <button class="stream-preview-button" type="button" data-stream-preview data-streamer="LoreWeaver" data-game="Baldur's Gate 3" data-viewers="4,185">View demo</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="stream-card" data-stream-card data-category="Racing">
+                  <div class="stream-card__media">
+                    <img src="assets/images/stream-04.jpg" alt="Illustrative gameplay scene" loading="lazy">
+                    <span class="stream-card__demo">DEMO</span>
+                    <span class="stream-card__live" aria-label="Live-style indicator for demonstration only"><i aria-hidden="true"></i> LIVE <small>DEMO</small></span>
+                  </div>
+                  <div class="stream-card__body">
+                    <div class="stream-card__creator">
+                      <img src="assets/images/avatar-04.jpg" alt="" loading="lazy">
+                      <div><h3>DriftNova</h3><span>Sample streamer</span></div>
+                    </div>
+                    <p class="stream-card__game"><i class="fa fa-gamepad" aria-hidden="true"></i> Forza Horizon 5 <span>Racing</span></p>
+                    <div class="stream-card__footer">
+                      <span class="stream-viewers"><i class="fa fa-eye" aria-hidden="true"></i> 3,762 sample viewers</span>
+                      <button class="stream-preview-button" type="button" data-stream-preview data-streamer="DriftNova" data-game="Forza Horizon 5" data-viewers="3,762">View demo</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="stream-card" data-stream-card data-category="Strategy">
+                  <div class="stream-card__media">
+                    <img src="assets/images/stream-05.jpg" alt="Illustrative gaming artwork" loading="lazy">
+                    <span class="stream-card__demo">DEMO</span>
+                    <span class="stream-card__live" aria-label="Live-style indicator for demonstration only"><i aria-hidden="true"></i> LIVE <small>DEMO</small></span>
+                  </div>
+                  <div class="stream-card__body">
+                    <div class="stream-card__creator">
+                      <img src="assets/images/avatar-01.jpg" alt="" loading="lazy">
+                      <div><h3>MacroMason</h3><span>Sample streamer</span></div>
+                    </div>
+                    <p class="stream-card__game"><i class="fa fa-gamepad" aria-hidden="true"></i> Age of Empires IV <span>Strategy</span></p>
+                    <div class="stream-card__footer">
+                      <span class="stream-viewers"><i class="fa fa-eye" aria-hidden="true"></i> 2,906 sample viewers</span>
+                      <button class="stream-preview-button" type="button" data-stream-preview data-streamer="MacroMason" data-game="Age of Empires IV" data-viewers="2,906">View demo</button>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="stream-card" data-stream-card data-category="FPS">
+                  <div class="stream-card__media">
+                    <img src="assets/images/stream-06.jpg" alt="Illustrative gaming artwork" loading="lazy">
+                    <span class="stream-card__demo">DEMO</span>
+                    <span class="stream-card__live" aria-label="Live-style indicator for demonstration only"><i aria-hidden="true"></i> LIVE <small>DEMO</small></span>
+                  </div>
+                  <div class="stream-card__body">
+                    <div class="stream-card__creator">
+                      <img src="assets/images/avatar-02.jpg" alt="" loading="lazy">
+                      <div><h3>VantaScope</h3><span>Sample streamer</span></div>
+                    </div>
+                    <p class="stream-card__game"><i class="fa fa-gamepad" aria-hidden="true"></i> Counter-Strike 2 <span>FPS</span></p>
+                    <div class="stream-card__footer">
+                      <span class="stream-viewers"><i class="fa fa-eye" aria-hidden="true"></i> 1,847 sample viewers</span>
+                      <button class="stream-preview-button" type="button" data-stream-preview data-streamer="VantaScope" data-game="Counter-Strike 2" data-viewers="1,847">View demo</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <p class="stream-empty" id="streams-empty" role="status" hidden>No demo streams in this category yet.</p>
+            </section>
+
+            <section class="stream-rankings" aria-labelledby="ranking-title">
+              <div class="streams-section-heading">
+                <div>
+                  <span class="streams-eyebrow">Community spotlight</span>
+                  <h2 id="ranking-title">Featured streamer rankings</h2>
+                </div>
+                <span class="ranking-demo-label">Sample ranking · Demo data</span>
+              </div>
+              <ol class="ranking-list">
+                <li><span class="ranking-position">01</span><img src="assets/images/avatar-01.jpg" alt="" loading="lazy"><div class="ranking-identity"><strong>NeonRook</strong><span>Valorant · FPS</span></div><span class="ranking-viewers">8,421 <small>sample viewers</small></span></li>
+                <li><span class="ranking-position">02</span><img src="assets/images/avatar-02.jpg" alt="" loading="lazy"><div class="ranking-identity"><strong>MiraMeteor</strong><span>Apex Legends · Battle Royale</span></div><span class="ranking-viewers">6,230 <small>sample viewers</small></span></li>
+                <li><span class="ranking-position">03</span><img src="assets/images/avatar-03.jpg" alt="" loading="lazy"><div class="ranking-identity"><strong>LoreWeaver</strong><span>Baldur's Gate 3 · RPG</span></div><span class="ranking-viewers">4,185 <small>sample viewers</small></span></li>
+                <li><span class="ranking-position">04</span><img src="assets/images/avatar-04.jpg" alt="" loading="lazy"><div class="ranking-identity"><strong>DriftNova</strong><span>Forza Horizon 5 · Racing</span></div><span class="ranking-viewers">3,762 <small>sample viewers</small></span></li>
+                <li><span class="ranking-position">05</span><img src="assets/images/avatar-01.jpg" alt="" loading="lazy"><div class="ranking-identity"><strong>MacroMason</strong><span>Age of Empires IV · Strategy</span></div><span class="ranking-viewers">2,906 <small>sample viewers</small></span></li>
+              </ol>
+            </section>
+
+            <section class="stream-events" aria-labelledby="events-title">
+              <div class="streams-section-heading">
+                <div>
+                  <span class="streams-eyebrow">Mark your calendar</span>
+                  <h2 id="events-title">Upcoming gaming events</h2>
+                </div>
+                <span class="ranking-demo-label">Illustrative schedule · Demo</span>
+              </div>
+              <div class="event-grid">
+                <article class="event-card">
+                  <div class="event-date"><span>DEC</span><strong>07</strong></div>
+                  <div><span class="event-type">COMMUNITY CUP · DEMO</span><h3>GameZone Tactical Showdown</h3><p>Valorant · 18:00 UTC</p></div>
+                </article>
+                <article class="event-card">
+                  <div class="event-date event-date--purple"><span>DEC</span><strong>12</strong></div>
+                  <div><span class="event-type">RACE NIGHT · DEMO</span><h3>Neon Circuit Invitational</h3><p>Forza Horizon 5 · 20:00 UTC</p></div>
+                </article>
+                <article class="event-card">
+                  <div class="event-date"><span>DEC</span><strong>18</strong></div>
+                  <div><span class="event-type">STRATEGY SERIES · DEMO</span><h3>Commanders' Arena</h3><p>Age of Empires IV · 17:30 UTC</p></div>
+                </article>
+              </div>
+            </section>
+          </main>
+
+          <dialog class="stream-preview-dialog" id="stream-preview-dialog" aria-labelledby="stream-preview-title">
+            <div class="stream-preview-dialog__top">
+              <span class="streams-eyebrow">GameZone · Demo preview</span>
+              <button type="button" class="stream-preview-dialog__close" data-preview-close aria-label="Close demo preview">&times;</button>
+            </div>
+            <h2 id="stream-preview-title"></h2>
+            <p id="stream-preview-game"></p>
+            <div class="stream-preview-dialog__notice">
+              <i class="fa fa-info-circle" aria-hidden="true"></i>
+              This is demonstration content only. No live video or actual channel is available.
+            </div>
+            <p class="stream-preview-dialog__viewers" id="stream-preview-viewers"></p>
+          </dialog>
+
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <p>© 2026 GameZone. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Scripts -->
+  <!-- Bootstrap core JavaScript -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+
+  <script src="assets/js/isotope.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/tabs.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script src="assets/js/custom.js"></script>
+  <script src="assets/js/streams.js"></script>
+
+
+  </body>
+
+</html>
